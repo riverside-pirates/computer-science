@@ -24,6 +24,10 @@ jobs:
           GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
           SHA: ${{ github.sha }}
         run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "DISPATCH_TOKEN is not set; skipping"
+            exit 0
+          fi
           gh api --method POST repos/riverside-pirates/computer-science-essentials/dispatches \
             -f event_type=guides-changed \
             -f "client_payload[sha]=$SHA" \
