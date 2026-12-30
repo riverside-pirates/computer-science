@@ -53,12 +53,12 @@ overboard for you.
 
 1. On github.com, click your profile picture → **Settings**.
 2. In the left menu, click **Codespaces**.
-3. Find **Default retention period**. Type `7` in that box, then click
+3. Find **Default retention period**. Type `14` in that box, then click
    **Save**.
 
-✅ **Checkpoint:** the **Default retention period** box says 7.
+✅ **Checkpoint:** the **Default retention period** box says 14.
 
-From now on, every new codespace deletes itself after 7 days without being
+From now on, every new codespace deletes itself after 14 days without being
 opened. The codespaces you already have don't change: delete the finished
 ones yourself (see **Codespace hours** above).
 
