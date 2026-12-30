@@ -42,21 +42,26 @@ during the year. So treat every hour like treasure.
   picture → **Your codespaces** → **⋯** → **Delete**. Sync first!
 - **Keep the default machine size.** A bigger machine burns hours faster.
 
-## 🧹 Set this once: clear out old codespaces
+Codespace won't start? Your work is safe on GitHub as long as you clicked
+**Sync Changes**. Tell your teacher.
 
-Old codespaces take up space even when they're stopped. Run out of space and
-none of your codespaces will open. Tell GitHub to throw the old ones overboard
-for you.
+## 🧹 Set this once: old codespaces delete themselves
+
+Every codespace you leave behind uses up storage, even when it's stopped. Run
+out and none of your codespaces will open. Tell GitHub to throw old ones
+overboard for you.
 
 1. On github.com, click your profile picture → **Settings**.
 2. In the left menu, click **Codespaces**.
-3. Find **Default retention period**. Type `7` and click **Save**.
+3. Find **Default retention period**. Type `7` in that box, then click
+   **Save**.
 
-✅ **Checkpoint:** the box says 7 days.
+✅ **Checkpoint:** the **Default retention period** box says 7.
 
-Now a codespace you haven't opened for 7 days deletes itself. Your work is
-safe as long as you clicked **Sync Changes**. Need it again? Make a new
-codespace.
+From now on, every new codespace deletes itself after 7 days without being
+opened. The codespaces you already have don't change: delete the finished
+ones yourself (see **Codespace hours** above).
 
-Codespace won't start? Your work is safe on GitHub as long as you clicked
-**Sync Changes**. Tell your teacher.
+> [!WARNING]
+> A deleted codespace takes any work you didn't sync down with it, for good.
+> Click **Sync Changes** every time you leave.
