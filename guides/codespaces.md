@@ -44,3 +44,24 @@ during the year. So treat every hour like treasure.
 
 Codespace won't start? Your work is safe on GitHub as long as you clicked
 **Sync Changes**. Tell your teacher.
+
+## 🧹 Set this once: old codespaces delete themselves
+
+Every codespace you leave behind uses up storage, even when it's stopped. Run
+out and none of your codespaces will open. Tell GitHub to throw old ones
+overboard for you.
+
+1. On github.com, click your profile picture → **Settings**.
+2. In the left menu, click **Codespaces**.
+3. Find **Default retention period**. Type `14` in that box, then click
+   **Save**.
+
+✅ **Checkpoint:** the **Default retention period** box says 14.
+
+From now on, every new codespace deletes itself after 14 days without being
+opened. The codespaces you already have don't change: delete the finished
+ones yourself (see **Codespace hours** above).
+
+> [!WARNING]
+> A deleted codespace takes any work you didn't sync down with it, for good.
+> Click **Sync Changes** every time you leave.
